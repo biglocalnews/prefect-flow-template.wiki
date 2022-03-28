@@ -1,4 +1,4 @@
-A template repository with all the fundamentals needed to develop and deploy a Python data-processing routine for [Prefect](prefect.io) pipelines.
+A [template repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template) with all the fundamentals needed to develop and deploy a Python data-processing routine for [Prefect](prefect.io) pipelines.
 
 It contains:
 
