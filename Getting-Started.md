@@ -1,5 +1,3 @@
-## Getting started
-
 Install [docker](https://docs.docker.com/get-docker/) and [docker-compose](https://docs.docker.com/compose/install/).
 
 Create a new repository using this template. Clone your repository and move into the directory on your terminal.
