@@ -1,4 +1,4 @@
-This repository is a template with all the fundamentals needed to develop and deploy a Python routine that runs within Prefect’s cloud pipelines.
+A template repository with all the fundamentals needed to develop and deploy a Python data-processing routine to run in a [Prefect](prefect.io) pipeline.
 
 It contains:
 
