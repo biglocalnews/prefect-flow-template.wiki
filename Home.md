@@ -16,3 +16,7 @@ This wiki contains documentation explaining how to configure and run the code. T
 * [Getting Started](https://github.com/biglocalnews/prefect-flow-template/wiki/1.-Getting-Started)
 * [Deployment](https://github.com/biglocalnews/prefect-flow-template/wiki/2.-Deployment)
 * [Releasing](https://github.com/biglocalnews/prefect-flow-template/wiki/3.-Releasing)
+
+## About
+
+The project is sponsored by [Big Local News](https://biglocalnews.org/#/about), a program at Stanford University that collects data for impactful journalism. The code is maintained by [Ben Welsh](https://palewi.re/who-is-ben-welsh/), a visiting data journalist from the Los Angeles Times.
