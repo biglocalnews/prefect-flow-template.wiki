@@ -9,6 +9,10 @@ It contains:
 * 🧪 Unit tests via pytest
 * 🚢 Automated deployment via GitHub releases and actions
 
-This wiki contains documentation explaining how to configure and run the code.
+This wiki contains documentation explaining how to configure and run the code. The repository does not include the necessary configuration of a [Prefect Agent](https://docs.prefect.io/orchestration/agents/overview.html) to orchestrate flow runs.
 
-The repository does not include the necessary configuration of a [Prefect Agent](https://docs.prefect.io/orchestration/agents/overview.html) to orchestrate flow runs.
+## Table of contents
+
+* [Getting Started](https://github.com/biglocalnews/prefect-flow-template/wiki/1.-Getting-Started)
+* [Deployment](https://github.com/biglocalnews/prefect-flow-template/wiki/2.-Deployment)
+* [Releasing](https://github.com/biglocalnews/prefect-flow-template/wiki/3.-Releasing)
