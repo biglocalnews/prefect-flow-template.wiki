@@ -1,4 +1,4 @@
-A template repository with all the fundamentals needed to develop and deploy a Python data-processing routine to run in a [Prefect](prefect.io) pipeline.
+A template repository with all the fundamentals needed to develop and deploy a Python data-processing routine for [Prefect](prefect.io) pipelines.
 
 It contains:
 
