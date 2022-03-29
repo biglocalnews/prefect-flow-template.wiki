@@ -14,7 +14,7 @@ This wiki contains documentation explaining how to configure and run the code. T
 ## Table of contents
 
 * [Getting Started](https://github.com/biglocalnews/prefect-flow-template/wiki/1.-Getting-Started)
-* [Deployment](https://github.com/biglocalnews/prefect-flow-template/wiki/2.-Deployment)
+* [Google Cloud Deployment Configuration](https://github.com/biglocalnews/prefect-flow-template/wiki/2.-Google-Cloud-Deployment-Configuration)
 * [Releasing updates](https://github.com/biglocalnews/prefect-flow-template/wiki/3.-Releasing-updates)
 
 ## About
